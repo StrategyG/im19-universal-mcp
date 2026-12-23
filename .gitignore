@@ -18,3 +18,14 @@ htmlcov/
 
 # Local Codespaces demo credentials and realm import; never commit
 .im19-codespaces/
+
+# Secret material - never commit (StrategyG standardisation, 2026-12-23)
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*credentials*
+*secret*
+*token*
