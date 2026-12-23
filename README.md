@@ -1,5 +1,14 @@
 # IM19 Universal MCP — Intelligent Mind 19
 
+> **Status (2026-12-23):** Part of the [StrategyG](https://github.com/StrategyG)
+> ecosystem. This repository has been dormant since November 2026 (latest
+> `main` commit 2026-11-05) and is a Tier 2 REVIVE candidate. It is **not
+> production-ready**: the 0.3.0 baseline is read-only, the write path is an
+> opt-in prototype, and no live Google, YouTube, or ChatGPT connection is
+> claimed. There is **no LICENSE file yet**, so no rights to use, copy,
+> modify, or distribute this code are granted; the licence decision is still
+> pending with the owner. See `SECURITY.md` and `CONTRIBUTING.md`.
+
 **Status: 0.3.0 read-only gateway baseline; an opt-in, approval-gated Drive folder creation prototype is under review (not a production write release).** Includes authenticated browser linking, encrypted provider credentials, shared quotas and transactional audit. See the [production readiness report](docs/PRODUCTION_READINESS.md) for executed checks and remaining deployment acceptance. No live Google, YouTube or ChatGPT connection is claimed.
 
 ## Architecture
